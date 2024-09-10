@@ -1,4 +1,4 @@
-<h1 align="center">Products Api Rest Project</h1><br>
+<h1 align="center">API-Rest pour la Gestion de Produits</h1><br>
 <p align="center">
   <img src="https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png" 
        alt="Products Api Rest interface"/>
