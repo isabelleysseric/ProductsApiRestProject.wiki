@@ -195,26 +195,6 @@ pdflatex ProductsApiRestProject.tex
 
 
 
-## Contribution
-
-Les contributions sont les bienvenues ! Pour contribuer :
-
-1. Fork le dépôt.
-2. Créez une nouvelle branche pour votre fonctionnalité (`git checkout -b feature/your-feature`).
-3. Validez vos modifications (`git commit -am 'Add a new feature'`).
-4. Pousser la branche (`git push origin feature/your-feature`).
-5. Créez une Pull Request.
-
-Veuillez suivre les conventions de codage et documenter vos modifications.
-
-
-
-## Licence
-
-Ce projet est sous licence MIT. Consultez le fichier [LICENSE]() pour plus de détails.
-
-
-
 ## Structure du Projet
 
 ```
@@ -265,5 +245,25 @@ ProductsApiRestProject/
 ```
 
 Ce fichier `README.md` est conçu pour être complet et convivial, fournissant toutes les informations nécessaires pour installer, utiliser et contribuer à `MyApiProject`.
+
+
+
+## Contribution
+
+Les contributions sont les bienvenues ! Pour contribuer :
+
+1. Fork le dépôt.
+2. Créez une nouvelle branche pour votre fonctionnalité (`git checkout -b feature/your-feature`).
+3. Validez vos modifications (`git commit -am 'Add a new feature'`).
+4. Pousser la branche (`git push origin feature/your-feature`).
+5. Créez une Pull Request.
+
+Veuillez suivre les conventions de codage et documenter vos modifications.
+
+
+
+## Licence
+
+Ce projet est sous licence MIT. Consultez le fichier [LICENSE](https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/LICENSE) pour plus de détails.
 
 
