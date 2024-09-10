@@ -1,6 +1,4 @@
-<p align="center">
-  <h1>Products Api Rest Project</h1><br>
-</p>
+<h1 align="center">Products Api Rest Project</h1><br>
 <p align="center">
   <img src="https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png" 
        alt="Products Api Rest interface"/>
