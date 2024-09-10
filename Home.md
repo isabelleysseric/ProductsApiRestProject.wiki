@@ -15,7 +15,7 @@
 <br/>
 
 
-## Autheur
+## Auteur
 [Isabelle Eysseric](https://github.com/isabelleysseric)
 <br/>
 <br/>
