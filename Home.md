@@ -39,8 +39,8 @@ API-Rest for Product Management is a RESTful API built with ASP.NET Core that al
 - [Generating Documentation](#generating-documentation)
   - [HTML Documentation](#html-documentation)
   - [PDF Documentation](#pdf-documentation)
-- [Contributing](#contributing)
 - [Project Structure](#project-structure)
+- [Contributing](#contributing)
 - [License](#license)
 
 
@@ -191,20 +191,6 @@ pdflatex ProductsApiRestProject.tex
 
 
 
-## Contributing
-
-Contributions are welcome! To contribute:
-
-1. Fork the repository.
-2. Create a new branch for your feature (`git checkout -b feature/your-feature`).
-3. Commit your changes (`git commit -am 'Add a new feature'`).
-4. Push the branch (`git push origin feature/your-feature`).
-5. Create a Pull Request.
-
-Please follow the coding conventions and document your changes.
-
-
-
 ## Project Structure
 
 ```
@@ -258,9 +244,23 @@ This `README.md` file is designed to be comprehensive and user-friendly, providi
 
 
 
+## Contributing
+
+Contributions are welcome! To contribute:
+
+1. Fork the repository.
+2. Create a new branch for your feature (`git checkout -b feature/your-feature`).
+3. Commit your changes (`git commit -am 'Add a new feature'`).
+4. Push the branch (`git push origin feature/your-feature`).
+5. Create a Pull Request.
+
+Please follow the coding conventions and document your changes.
+
+
+
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE]() file for details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/LICENSE) file for details.
 
 
 
