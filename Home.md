@@ -1,7 +1,7 @@
-<h1 align="center">API-Rest pour la Gestion de Produits</h1><br>
+<h1 align="center">API-Rest for Product Management</h1><br>
 <p align="center">
   <img src="https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png" 
-       alt="Products Api Rest interface"/>
+       alt="Products API-Rest interface image"/>
 </p>  
 
 <p align='center'>
@@ -15,7 +15,7 @@
 <br/>
 
 
-## Auteur
+## Author
 [Isabelle Eysseric](https://github.com/isabelleysseric)
 <br/>
 <br/>
@@ -23,13 +23,16 @@
 
 ## Project description
 
-ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you to manage two main entities: `Products` and `Items`. This project also includes complete documentation generated with Sphinx, available in multiple formats, including HTML and PDF.
+API-Rest for Product Management is a RESTful API built with ASP.NET Core that allows you to manage two main entities: `Products` and `Items`. This project also includes complete documentation generated with Sphinx, available in multiple formats, including HTML and PDF.
 
 
 ## Table of Contents
 
 - [Features](#features)
 - [Installation](#installation)
+  - [Prerequisites](#prerequisites)
+  - [Clone the Repository](#clone-the-repository)
+  - [Install Dependencies](#install-dependencies)
 - [Usage](#usage)
   - [API Endpoints](#api-endpoints)
   - [Request Examples](#request-examples)
@@ -37,6 +40,7 @@ ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you 
   - [HTML Documentation](#html-documentation)
   - [PDF Documentation](#pdf-documentation)
 - [Contributing](#contributing)
+- [Project Structure](#project-structure)
 - [License](#license)
 
 
@@ -50,6 +54,7 @@ ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you 
   - Add a new item
   - Update an existing item
   - Delete an item
+
 - **Product Management**:
   
   - Retrieve all products
@@ -57,6 +62,7 @@ ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you 
   - Add a new product
   - Update an existing product
   - Delete a product
+
 - **Documentation**:
   
   - Project documentation generated with Sphinx.
@@ -73,12 +79,14 @@ ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you 
 - [Sphinx](https://www.sphinx-doc.org/en/master/) and [sphinx-intl](https://sphinx-intl.readthedocs.io/en/latest/) (for documentation)
 - [MikTeX](https://miktex.org/download) (Windows) or [TeX Live](https://www.tug.org/texlive/) (Linux/macOS) for PDF generation
 
+
 ### Clone the Repository
 
 ```bash
 git clone https://github.com/your-username/ProductsApiRestProject.git
 cd ProductsApiRestProject
 ```
+
 
 ### Install Dependencies
 
@@ -106,7 +114,9 @@ dotnet run
 
 The API will be accessible at `http://localhost:5000`.
 
+
 ### API Endpoints
+
 
 #### Items
 
@@ -118,6 +128,7 @@ The API will be accessible at `http://localhost:5000`.
 | PUT    | `/api/items/{id}` | Update an existing item        |
 | DELETE | `/api/items/{id}` | Delete an item                 |
 
+
 #### Products
 
 | Method | Endpoint             | Description                       |
@@ -128,13 +139,16 @@ The API will be accessible at `http://localhost:5000`.
 | PUT    | `/api/products/{id}` | Update an existing product        |
 | DELETE | `/api/products/{id}` | Delete a product                  |
 
+
 ### Request Examples
+
 
 #### Retrieve All Items
 
 ```bash
 curl -X GET http://localhost:5000/api/items
 ```
+
 
 #### Add a New Product
 
@@ -152,6 +166,7 @@ curl -X POST http://localhost:5000/api/products \
 
 ## Generating Documentation
 
+
 ### HTML Documentation
 
 To generate the documentation in HTML format:
@@ -161,6 +176,7 @@ sphinx-build -b html source/ _build/html
 ```
 
 The HTML files will be available in the `_build/html` directory.
+
 
 ### PDF Documentation
 
@@ -189,13 +205,7 @@ Please follow the coding conventions and document your changes.
 
 
 
-## License
-
-This project is licensed under the MIT License. See the [LICENSE]() file for details.
-
-
-
-## Structure du Projet
+## Project Structure
 
 ```
 ProductsApiRestProject/
@@ -245,5 +255,14 @@ ProductsApiRestProject/
 ```
 
 This `README.md` file is designed to be comprehensive and user-friendly, providing all the necessary information to install, use, and contribute to `MyApiProject`.
+
+
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE]() file for details.
+
+
+
 
 
