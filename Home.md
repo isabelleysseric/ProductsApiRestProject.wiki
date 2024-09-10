@@ -2,7 +2,7 @@
 
 ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you to manage two main entities: `Products` and `Items`. This project also includes complete documentation generated with Sphinx, available in multiple formats, including HTML and PDF.
 
-![User interface image](doc/images/user-interface.png)
+![User interface image](https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png)
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/ProductsApiRestProject">ProductsApiRestProject</a> (GitHub)
