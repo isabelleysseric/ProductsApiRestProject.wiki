@@ -1,5 +1,5 @@
 <p align="center">
-  <h1>Products Api Rest Project<br>
+  <h1>Products Api Rest Project</h1><br>
 </p>
 <p align="center">
   <img src="https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png" 
