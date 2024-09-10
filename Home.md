@@ -1,8 +1,13 @@
-# Welcome to the Products API-Rest Project wiki!
+<p align="center">
+  <h1>Products Api Rest Project<br>
+</p>
+<p align="center">
+  <img src="https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png" 
+       alt="Products Api Rest interface"/>
+</p>  
 
-ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you to manage two main entities: `Products` and `Items`. This project also includes complete documentation generated with Sphinx, available in multiple formats, including HTML and PDF.
 
-![User interface image](https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png)
+<!-- ![User interface image](https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png) -->
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/ProductsApiRestProject">ProductsApiRestProject</a> (GitHub)
@@ -13,7 +18,17 @@ ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you 
   &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/">isabelle-eysseric</a> (LinkedIn) <br/>
 </p>
 <br/>
+
+
+## Author
+[Isabelle Eysseric](https://github.com/isabelleysseric)
 <br/>
+<br/>
+
+
+## Project description
+
+ProductsApiRestProject is a RESTful API built with ASP.NET Core that allows you to manage two main entities: `Products` and `Items`. This project also includes complete documentation generated with Sphinx, available in multiple formats, including HTML and PDF.
 
 
 ## Table of Contents
