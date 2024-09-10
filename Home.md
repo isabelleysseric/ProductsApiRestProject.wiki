@@ -4,9 +4,6 @@
        alt="Products Api Rest interface"/>
 </p>  
 
-
-<!-- ![User interface image](https://github.com/isabelleysseric/ProductsApiRestProject/blob/master/doc/images/user-interface.png) -->
-
 <p align='center'>
   <a href="https://github.com/isabelleysseric/ProductsApiRestProject">ProductsApiRestProject</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/ProductsApiRestProject/wiki">ProductsApiRestProject</a> (Wiki)<br/>
@@ -18,7 +15,7 @@
 <br/>
 
 
-## Author
+## Autheur
 [Isabelle Eysseric](https://github.com/isabelleysseric)
 <br/>
 <br/>
